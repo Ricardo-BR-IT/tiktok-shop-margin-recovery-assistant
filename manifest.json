@@ -1,0 +1,29 @@
+{
+  "slug": "tiktok-shop-margin-recovery-assistant",
+  "name": "TikTok Shop Margin Recovery Assistant",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Margin Optimization",
+  "pitch_summary": "Maximize your profit margins by recovering lost revenue through precise margin calculations and automated reconciliation of shipping subsidies, yielding an estimated 15% increase in net profits.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_margin_recovery",
+    "reconcile_shipping_subsidies",
+    "analyze_order_profitability"
+  ],
+  "sample_payload": {
+    "order_id": "123456789",
+    "shipping_cost": 5.99,
+    "product_cost": 29.99,
+    "sale_price": 49.99,
+    "shipping_subsidy": 2.0,
+    "tax_rate": 0.08,
+    "is_returned": false
+  },
+  "scopes": [
+    "shop.read",
+    "orders.read",
+    "products.read",
+    "reports.read"
+  ],
+  "payment_url": "https://buy.stripe.com/dRm14pcwpbSqfcE1ZN9N40W"
+}
